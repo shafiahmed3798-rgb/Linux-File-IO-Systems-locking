@@ -146,7 +146,7 @@ int main(int argc, char *argv[]) {
 ## OUTPUT
 
 
-![Uploading image.png…]()
+<img width="822" height="732" alt="image" src="https://github.com/user-attachments/assets/e2b16f03-ff93-4eda-899e-a6a5ac2dee23" />
 
 
 # RESULT:
